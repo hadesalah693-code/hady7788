@@ -36,6 +36,9 @@ use App\Livewire\Services\ServiceRequestForm;
 
 Route::get('/', HomeController::class)->name('home');
 
+// Temporary preview route for the proposed home redesign (design-3-final branch review).
+Route::view('/home-v2', 'home-v2')->name('home.v2.preview');
+
 Route::get('/properties', PropertyList::class)->name('properties.index');
 
 Route::get('/properties/{property:slug}', [PropertyController::class, 'show'])->name('properties.show');

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" width="260" height="64">
+  <g>
+    <path d="M228 6 C217 6 209 14 209 24 C209 36 228 52 228 52 C228 52 247 36 247 24 C247 14 239 6 228 6 Z" fill="#0e5c43"/>
+    <path d="M219 25 L228 16.5 L237 25" stroke="#c9a227" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="222" y="25" width="12" height="9" rx="1.5" fill="#ffffff"/>
+  </g>
+  <text class="word" x="197" y="44" text-anchor="start" font-family="Cairo, sans-serif" font-size="34" font-weight="700" fill="#0e5c43">الإمداد</text>
+</svg>
