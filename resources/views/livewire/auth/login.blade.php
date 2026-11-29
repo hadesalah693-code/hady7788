@@ -10,7 +10,7 @@
 
             <div class="relative">
                 <a href="{{ route('home') }}" class="inline-flex items-center gap-3">
-                    <img src="{{ asset('images/brand/mark.svg') }}" alt="" class="h-11 w-11 rounded-2xl ring-1 ring-white/15">
+                    <img src="{{ asset('images/brand/mark.svg') }}" alt="" class="h-[30px] w-[30px] rounded-lg ring-1 ring-white/25">
                     <span class="leading-tight">
                         <span class="block text-xl font-extrabold text-white">{{ __('app.brand') }}</span>
                         <span class="block text-[10px] font-bold tracking-[0.18em] text-brand-300">{{ __('app.tagline') }}</span>
