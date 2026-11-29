@@ -180,7 +180,7 @@ footer a:hover{color:var(--gold-l)}
 
 <div class="pick"><div class="wrap"><div class="pickrow">
 <a class="p p-prop" href="{{ route('properties.index') }}"><span class="pic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="M9 21v-7h6v7"/></svg></span><span><b>عقارات</b><small>بيع وإيجار في القاهرة والجيزة والإسكندرية ومطروح</small></span><span class="ar">←</span></a>
-<a class="p p-svc" href="#svcs"><span class="pic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#231d08" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span><span><b>خدمات</b><small>سباكة وكهرباء ونجارة وتكييف بفنيين معتمدين</small></span><span class="ar">←</span></a>
+<a class="p p-svc" href="{{ route('services.index') }}"><span class="pic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#231d08" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span><span><b>خدمات</b><small>سباكة وكهرباء ونجارة وتكييف بفنيين معتمدين</small></span><span class="ar">←</span></a>
 </div></div></div>
 
 <div class="sband" id="props"><div class="wrap">
@@ -191,7 +191,7 @@ footer a:hover{color:var(--gold-l)}
 <select name="price"><option value="">السعر</option><option>أقل من مليون</option><option>١ - ٣ مليون</option><option>أكثر من ٣ مليون</option></select>
 <input type="text" name="q" placeholder="ابحث باسم المنطقة أو الكمبوند">
 <button class="btn" type="submit"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>ابحث</button>
-<a class="btn gold" href="{{ route('services.request') }}">اطلب خدمة</a>
+<a class="btn gold" href="{{ route('services.index') }}">اطلب خدمة</a>
 </form>
 </div></div>
 
@@ -224,7 +224,7 @@ footer a:hover{color:var(--gold-l)}
 <div class="svsec" id="svcs">
 <div class="svhead">
 <div><h2>خدمات الإمداد</h2><p>اطلب سباكًا أو نجارًا أو كهربائيًا أو فني تكييف، وتابع طلبك خطوة بخطوة حتى إتمام الخدمة. الفنيون بيتم اعتمادهم من الإدارة بعد مراجعة بياناتهم.</p></div>
-<a class="btn gold" href="{{ route('services.request') }}">اطلب خدمة</a>
+<a class="btn gold" href="{{ route('services.index') }}">اطلب خدمة</a>
 </div>
 <div class="svcards">
 <a class="svc" href="{{ route('services.index') }}"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e0c160" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span><b>سباكة</b><p>تأسيس وصيانة شبكات المياه والصرف</p><span class="go">اطلب فني ←</span></a>
@@ -261,7 +261,7 @@ footer a:hover{color:var(--gold-l)}
 <div class="fgrid">
 <div><div class="flogo"><svg width="28" height="28" viewBox="0 0 48 48"><rect x="2" y="2" width="44" height="44" rx="11" fill="#c9a227"/><path d="M13 27 24 15l11 12" stroke="#0f1d16" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 33h14" stroke="#0f1d16" stroke-width="3.4" stroke-linecap="round"/></svg>الإمداد</div><p style="font-size:12.5px">منصة مصرية بتجمّع الباحثين عن عقار بالملّاك والوسطاء، وتوصلك بفنيين معتمدين لخدمات بيتك.</p></div>
 <div><h4>المنصة</h4><a href="{{ route('properties.index') }}">العقارات</a><a href="{{ route('services.index') }}">الخدمات</a><a href="#govs">المحافظات</a><a href="{{ route('account.properties.create') }}">أضف عقارك</a></div>
-<div><h4>حسابك</h4>@auth<a href="{{ route('account.dashboard') }}">حسابي</a><a href="{{ route('account.properties.index') }}">عقاراتي</a>@else<a href="{{ route('login') }}">تسجيل الدخول</a><a href="{{ route('register') }}">إنشاء حساب</a>@endauth<a href="{{ route('services.request') }}">اطلب خدمة</a></div>
+<div><h4>حسابك</h4>@auth<a href="{{ route('account.dashboard') }}">حسابي</a><a href="{{ route('account.properties.index') }}">عقاراتي</a>@else<a href="{{ route('login') }}">تسجيل الدخول</a><a href="{{ route('register') }}">إنشاء حساب</a>@endauth<a href="{{ route('services.index') }}">اطلب خدمة</a></div>
 </div>
 <div class="copy">© ٢٠٢٦ الإمداد. كل الحقوق محفوظة.</div>
 </div></footer>

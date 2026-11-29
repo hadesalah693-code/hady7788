@@ -46,7 +46,8 @@ Route::get('/property-images/{image}', PropertyImageController::class)
     ->whereNumber('image')
     ->name('properties.images.show');
 
-Route::get('/services', ServiceCatalog::class)->name('services.index');
+// The redesigned services page (design-3-final). The Livewire catalog class is kept for later.
+Route::view('/services', 'services-v2')->name('services.index');
 
 Route::get('/service-request-images/{image}', ServiceRequestImageController::class)
     ->whereNumber('image')
