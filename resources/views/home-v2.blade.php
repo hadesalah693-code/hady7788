@@ -9,6 +9,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>الإمداد | عقارات وخدمات في مصر</title>
+<link rel="icon" type="image/svg+xml" href="{{ asset('images/brand/favicon-1.svg') }}">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ asset('images/brand/favicon-32.png') }}">
+<link rel="icon" type="image/png" sizes="16x16" href="{{ asset('images/brand/favicon-16.png') }}">
+<link rel="apple-touch-icon" href="{{ asset('images/brand/apple-touch-icon.png') }}">
+
 <style>
 @font-face{font-family:'Cairo';font-weight:400 900;font-display:swap;src:url({{ asset('fonts/cairo-arabic.woff2') }}) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFC}
 @font-face{font-family:'Cairo';font-weight:400 900;font-display:swap;src:url({{ asset('fonts/cairo-latin.woff2') }}) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
@@ -259,7 +264,7 @@ footer a:hover{color:var(--gold-l)}
 
 <footer><div class="wrap">
 <div class="fgrid">
-<div><div class="flogo"><svg width="28" height="28" viewBox="0 0 48 48"><rect x="2" y="2" width="44" height="44" rx="11" fill="#c9a227"/><path d="M13 27 24 15l11 12" stroke="#0f1d16" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 33h14" stroke="#0f1d16" stroke-width="3.4" stroke-linecap="round"/></svg>الإمداد</div><p style="font-size:12.5px">منصة مصرية بتجمّع الباحثين عن عقار بالملّاك والوسطاء، وتوصلك بفنيين معتمدين لخدمات بيتك.</p></div>
+<div><div class="flogo"><svg width="28" height="28" viewBox="0 0 48 48"><rect x="2" y="2" width="44" height="44" rx="11" fill="#0e5c43" stroke="rgba(255,255,255,.32)" stroke-width="2"/><path d="M13 27 24 15l11 12" stroke="#c9a227" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 33h14" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg>الإمداد</div><p style="font-size:12.5px">منصة مصرية بتجمّع الباحثين عن عقار بالملّاك والوسطاء، وتوصلك بفنيين معتمدين لخدمات بيتك.</p></div>
 <div><h4>المنصة</h4><a href="{{ route('properties.index') }}">العقارات</a><a href="{{ route('services.index') }}">الخدمات</a><a href="#govs">المحافظات</a><a href="{{ route('account.properties.create') }}">أضف عقارك</a></div>
 <div><h4>حسابك</h4>@auth<a href="{{ route('account.dashboard') }}">حسابي</a><a href="{{ route('account.properties.index') }}">عقاراتي</a>@else<a href="{{ route('login') }}">تسجيل الدخول</a><a href="{{ route('register') }}">إنشاء حساب</a>@endauth<a href="{{ route('services.index') }}">اطلب خدمة</a></div>
 </div>
