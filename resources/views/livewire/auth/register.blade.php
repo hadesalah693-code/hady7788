@@ -2,7 +2,7 @@
     <div class="mx-auto grid max-w-6xl items-start gap-10 lg:grid-cols-[1fr_minmax(0,520px)]">
         <div class="hidden lg:block">
             <a href="{{ route('home') }}" class="inline-flex items-center gap-2.5">
-                <img src="{{ asset('images/logo.svg') }}" alt="" class="h-11 w-11 rounded-xl shadow-sm">
+                <img src="{{ asset('images/brand/mark.svg') }}" alt="" class="h-11 w-11 rounded-xl shadow-sm">
                 <span class="leading-tight">
                     <span class="block text-xl font-extrabold text-slate-900">{{ __('app.brand') }}</span>
                     <span class="block text-[10px] font-semibold tracking-wider text-slate-400">{{ __('app.tagline') }}</span>

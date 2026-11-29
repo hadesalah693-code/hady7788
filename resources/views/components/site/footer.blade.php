@@ -35,7 +35,7 @@
     <div class="relative container-aqari grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
         <div>
             <a href="{{ route('home') }}" class="inline-flex items-center gap-3">
-                <img src="{{ asset('images/logo.svg') }}" alt="" class="h-11 w-11 rounded-2xl ring-1 ring-white/10">
+                <img src="{{ asset('images/brand/mark.svg') }}" alt="" class="h-11 w-11 rounded-2xl ring-1 ring-white/10">
                 <span class="leading-tight">
                     <span class="block text-xl font-extrabold text-white">{{ __('app.brand') }}</span>
                     <span class="block text-[10px] font-bold tracking-[0.18em] text-brand-300">{{ __('app.tagline') }}</span>

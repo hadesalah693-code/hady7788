@@ -23,7 +23,7 @@
     {{-- Main navigation --}}
     <div class="container-aqari flex h-[72px] items-center justify-between gap-4">
         <a href="{{ route('home') }}" class="group flex shrink-0 items-center gap-3" aria-label="{{ __('app.brand') }}">
-            <img src="{{ asset('images/logo.svg') }}" alt="" class="h-11 w-11 rounded-2xl shadow-card ring-1 ring-slate-200/60 transition group-hover:scale-[1.03]">
+            <img src="{{ asset('images/brand/mark.svg') }}" alt="" class="h-11 w-11 rounded-2xl shadow-card ring-1 ring-slate-200/60 transition group-hover:scale-[1.03]">
             <span class="leading-tight">
                 <span class="block text-xl font-extrabold tracking-tight text-slate-900">{{ __('app.brand') }}</span>
                 <span class="block text-[10px] font-bold tracking-[0.18em] text-brand-600">{{ __('app.tagline') }}</span>
